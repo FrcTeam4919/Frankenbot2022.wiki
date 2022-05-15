@@ -14,7 +14,7 @@
 
 # Interfaces
 ## Drive Base 
-| Description | Connector | Type | Direction | # wires | Size| Remote End | Total Wires | Total Connections | Pins/connector |
+| Description | Connector | Type | Direction | # wires | Size| Remote End | Total Wires | Total Connections | Pins connector |
 | ----------- | --- |  --- |  --- |  --- |  --- |  --- |  --- |  --- |  --- | 
 | Battery Power| SB50 | Power | Out | 2 | 6 | Power Board | 2 | 1 | 2 |
 | Motors (4-8) | [PP45](https://powerwerx.com/anderson-powerpole-connectors-45amp-unassembled) | Power | In | 2 | 12 | Power Board | 16 | 8 | 2 |
