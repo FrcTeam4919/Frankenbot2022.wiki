@@ -14,10 +14,28 @@
 
 # Interfaces
 ## Drive Base 
-| Description | Connector | Type | Direction | # wires | Size| Remote End | Total Wires | Total Connections | Pins connector |
+| Description | Connector | Type | Direction | # wires | Size| Remote End | Total Wires | Total Connections | Pins/ connector |
 | ----------- | --- |  --- |  --- |  --- |  --- |  --- |  --- |  --- |  --- | 
 | Battery Power| SB50 | Power | Out | 2 | 6 | Power Board | 2 | 1 | 2 |
 | Motors (4-8) | [PP45](https://powerwerx.com/anderson-powerpole-connectors-45amp-unassembled) | Power | In | 2 | 12 | Power Board | 16 | 8 | 2 |
-| Quad Encoder (4) | [Dupont](https://experience.molex.com/solutions/first-robotics) | Signal | Out | 4 | 22 | Power Board | 16 | 4 | 4 |
-| CAN Bus | DuPont | Signal | In | 2 | 22 | Power Board | 2 | 1 |  | 2 |
-| PCM | 3M Link | Power | In | 2 | 18 | Power Board | 2 | 1 | 2 |
+| Quad Encoder (4) | [Dupont](https://experience.molex.com/solutions/first-robotics) | Signal | Out | 4 | 22 | Control Board | 16 | 4 | 4 |
+| CAN Bus to PCM | DuPont | Signal | In | 2 | 22 | Power Board | 2 | 1 | 2 |
+| PCM Power| [3M Link 381 Series](https://multimedia.3m.com/mws/media/771371O/3mtm-link-connectors-2-position-3-2-1-disty.pdf?&fn=811%202Positio%20LinkDisty%20.pdf)| Power | In | 2 | 18 | Power Board | 2 | 1 | 2 |
+
+## Power Board
+| Description | Connector | Type | Direction | # wires | Size| Remote End | Total Wires | Total Connections | Pins/ connector |
+| ----------- | --- |  --- |  --- |  --- |  --- |  --- |  --- |  --- |  --- | 
+| Battery Power| SB50 | Power | In | 2 | 6 | Drive Base | 2 | 1 | 2 |
+| Motor Power (4-8) | [PP45](https://powerwerx.com/anderson-powerpole-connectors-45amp-unassembled) | Power | Out | 2 | 12 | Drive Base | 16 | 8 | 2 |
+| RoboRio Power| [3M Link 381 Series](https://multimedia.3m.com/mws/media/771371O/3mtm-link-connectors-2-position-3-2-1-disty.pdf?&fn=811%202Positio%20LinkDisty%20.pdf) 4 Pos w VRM | Power | Out | 2 | 18 | Control Board | 2 | 1 | 2 |
+| VRM Power| 3M Link 4 Pos w RoboRio | Power | Out | 2 | 18 | Control Board | 2 | 1 | 2 |
+| PCM Power| 3M Link  **2** Pos | Power | Out | 2 | 18 | Drive Base| 2 | 1 | 2 |
+| CAN Bus (PDP and Motor controllers) | DuPont 3 pos | Signal | In | 2 | 22 | Control Board | 2 | 1 | 2 |
+
+## Control Board
+| Description | Connector | Type | Direction | # wires | Size| Remote End | Total Wires | Total Connections | Pins/ connector |
+| ----------- | --- |  --- |  --- |  --- |  --- |  --- |  --- |  --- |  --- | 
+| RoboRio Power| 3M Link 4 Pos w VRM | Power | In  | 2 | 18 | Power Board | 2 | 1 | 2 |
+| VRM Power| 3M Link 4 Pos w RoboRio | Power | In  | 2 | 18 | Power Board | 2 | 1 | 2 |
+| CAN Bus (to PDP, Motor controllers & PCM) | DuPont 3 Pos | Signal | Out | 2 | 22 | Power Board | 2 | 1 | 2 |
+| Quad Encoder (4) | [Dupont 8 Pos x 2?](https://experience.molex.com/solutions/first-robotics) | Signal | In  | 4 | 22 | Drive Base | 16 | 4 | 4 |
