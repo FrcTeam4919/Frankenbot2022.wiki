@@ -12,6 +12,9 @@
 | Right Solenoid ID | 0 |
 | Left Solenoid ID | 1|
 
+# Drive Train Configurations
+![Drive Train Configurations](https://user-images.githubusercontent.com/6474117/168458785-f4a5cfb3-3dad-4f8f-a25e-2408e8c82434.png)
+
 # Interfaces
 ## Drive Base 
 | Description | Connector | Type | Direction | # wires | Wire Size| Remote End | Total Wires | Total Connections | Pins/ connector |
