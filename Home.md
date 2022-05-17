@@ -15,6 +15,24 @@
 # Drive Train Configurations
 ![Drive Train Configurations](https://user-images.githubusercontent.com/6474117/168458785-f4a5cfb3-3dad-4f8f-a25e-2408e8c82434.png)
 
+## Drive Train Dimensions/Drawings
+
+### West Coast
+* Size for Bumpers
+* Sizes for Control Boards
+
+### West Coast With Shifter
+* Size for Bumpers
+* Sizes for Control Boards
+
+### Swerve
+* Size for Bumpers
+* Sizes for Control Boards
+
+### Mechanum
+* Size for Bumpers
+* Sizes for Control Boards
+
 # Control Board Drawings
 ## Dimensions
 
