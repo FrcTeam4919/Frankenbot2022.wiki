@@ -16,9 +16,9 @@
 ![Drive Train Configurations](https://user-images.githubusercontent.com/6474117/168458785-f4a5cfb3-3dad-4f8f-a25e-2408e8c82434.png)
 
 # Control Board Drawings
-# Dimensions
+## Dimensions
 
-# Internal Parts Placement
+## Internal Parts Placement
 
 # Interfaces
 ## Drive Base 
