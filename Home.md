@@ -15,20 +15,20 @@ Frankenbot 2022
 ![Drive Train Configurations](https://user-images.githubusercontent.com/6474117/168458785-f4a5cfb3-3dad-4f8f-a25e-2408e8c82434.png)
 
 ## West Coast
-* Size for Bumpers
-* Sizes for Control Boards
+* Size for Bumpers = 
+* Sizes for Control Boards = (two areas, subtract battery)
 
 ## West Coast With Shifter
-* Size for Bumpers
-* Sizes for Control Boards
+* Size for Bumpers = 
+* Sizes for Control Boards = (two areas, subtract battery and pneumatics) (What about vertical mount?)
 
 ## Swerve
-* Size for Bumpers
-* Sizes for Control Boards
+* Size for Bumpers = 26" W by 34" L
+* Sizes for Control Boards = 26" W by 19" L
 
 ### Mechanum
-* Size for Bumpers
-* Sizes for Control Boards
+* Size for Bumpers = 
+* Sizes for Control Boards = 
 
 # Operator Interface
 ## Mapping of Functions to operator Console buttons and Joystick
@@ -66,9 +66,29 @@ Frankenbot 2022
 
 ### Internal Parts Placement
 * Power Board Internal Parts List
-  * TBD
+  * PDP
+  * Motor Controllers 
+    * 4 ea Spark MAX
+    * 4 ea ???
 * Control Board Internal Parts List
-  * TBD
+  * RoboRio
+    * Gyro?
+  * Radio
+  * VRM
+  * RSL
+  * Microsoft Camera ?
+
+* Drive Base
+  * Motors
+    * 4 Ea CIM?
+    * Additional 4 ?? on swerve
+  * Battery
+  * On Shifter
+    * PCM
+    * Compressor
+    * Air Tank
+    * Pressure Valve, pressure switch, regulator, stored pressure gauge, working pressure gauge
+    * Solenoids (In shifter gear box)
 
 ## Control Signals and Power Map Tables
 
