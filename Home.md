@@ -2,11 +2,14 @@
 Frankenbot 2022
 
 ## Define Requirements
-* Describe objectives of 
+* Build 4 different drivetrains for performance evaluation and training. Standardize drive frame size for reusable bumpers.  Make use of 1 set of controls that can easily be swapped among drive bases.
 
 ## Use Cases/Function Breakdown 
 * Verbs: Train, evaluate, learn.
-* 
+* Control systems:
+  * Modularized control systems into two boards for ease configuration and placement among different drive base configurations.
+  * Also, minimize number of connection interfaces between swappable items
+  * Standardize connectors and locations on control boards and drive bases for ease of swapping
 
 # Alternative Designs for Drive Train Configurations
 ![Drive Train Configurations](https://user-images.githubusercontent.com/6474117/168458785-f4a5cfb3-3dad-4f8f-a25e-2408e8c82434.png)
@@ -58,6 +61,7 @@ Frankenbot 2022
 * Control Board
 * Identify where the connectors are on the power control and each drive base. 
 * The drive base will likely have permanently mounted wires to connect between the Power and Control Boards
+* Need to make sure that the placement of connectors on the boards will work for all drive bases. Batter placement on drive base will drive the power board placement
 
 
 ### Internal Parts Placement
@@ -95,8 +99,13 @@ Frankenbot 2022
 | CAN Bus (to PDP, Motor controllers & PCM) | DuPont 3 Pos | Signal | Out | 2 | 22 | Power Board | 2 | 1 | 2 |
 | Quad Encoder (4) | [Dupont 8 Pos x 2?](https://experience.molex.com/solutions/first-robotics) | Signal | In  | 4 | 22 | Drive Base | 16 | 4 | 4 |
 
+## Interfaces Schematic
+Create graphical representation of the above tables.
+
 ## Signals Schematic
+TBD Later, When it is done it should be the internal schematic
 
 ## Power Schematic
-
+TBD Later, When it is done it should be the internal schematic
 ## Pneumatic Schematic
+TBD Later, When it is done it should be the internal schematic
