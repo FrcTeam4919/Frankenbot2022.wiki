@@ -11,8 +11,6 @@ Frankenbot 2022
 # Alternative Designs for Drive Train Configurations
 ![Drive Train Configurations](https://user-images.githubusercontent.com/6474117/168458785-f4a5cfb3-3dad-4f8f-a25e-2408e8c82434.png)
 
-* Drive Train Dimensions/Drawings
-
 ## West Coast
 * Size for Bumpers
 * Sizes for Control Boards
@@ -30,10 +28,13 @@ Frankenbot 2022
 * Sizes for Control Boards
 
 # Operator Interface
-## Maping of Functions to operator Console buttons and Joystick
+## Mapping of Functions to operator Console buttons and Joystick
+* Need to assign shifter.
 
 # Software
 ## Subsystems
+* List...
+
 ### Wheel Function to CAN ID
 | Drive Steer | D | D | D | D | S | S | S | S |
 | ----------- | --- |  --- |  --- |  --- |  --- |  --- |  --- |  --- | 
@@ -48,12 +49,16 @@ Frankenbot 2022
 | Left Solenoid ID | 1|
 
 ## Commands
+* List...
 
 # Control Systems
 ## Control Board Drawings
 ### Dimensions
 * Power Board
 * Control Board
+* Identify where the connectors are on the power control and each drive base. 
+* The drive base will likely have permanently mounted wires to connect between the Power and Control Boards
+
 
 ### Internal Parts Placement
 * Power Board Internal Parts List
@@ -89,3 +94,9 @@ Frankenbot 2022
 | VRM Power| 3M Link 4 Pos w RoboRio | Power | In  | 2 | 18 | Power Board | 2 | 1 | 2 |
 | CAN Bus (to PDP, Motor controllers & PCM) | DuPont 3 Pos | Signal | Out | 2 | 22 | Power Board | 2 | 1 | 2 |
 | Quad Encoder (4) | [Dupont 8 Pos x 2?](https://experience.molex.com/solutions/first-robotics) | Signal | In  | 4 | 22 | Drive Base | 16 | 4 | 4 |
+
+## Signals Schematic
+
+## Power Schematic
+
+## Pneumatic Schematic
