@@ -1,31 +1,27 @@
-# Control to Software Interface
-## Wheel Function to CAN ID
-| Drive Steer | D | D | D | D | S | S | S | S |
-| ----------- | --- |  --- |  --- |  --- |  --- |  --- |  --- |  --- | 
-| Left Right | L| L | R | R | L | L | R | R |
-| Front Back | F| B| F| B| F| B| F| B|
-| CAN ID | 0| 1| 2 | 3 | 4 |5 | 6 | 7|
+# Analysis
+Frankenbot 2022
 
-## West Coast Shifter Pneumatics
-| PCM CAN ID | 0|
-| ------------- | ------------- |
-| Right Solenoid ID | 0 |
-| Left Solenoid ID | 1|
+## Define Requirements
+* Describe objectives of 
 
-# Drive Train Configurations
+## Use Cases/Function Breakdown 
+* Verbs: Train, evaluate, learn.
+* 
+
+# Alternative Designs for Drive Train Configurations
 ![Drive Train Configurations](https://user-images.githubusercontent.com/6474117/168458785-f4a5cfb3-3dad-4f8f-a25e-2408e8c82434.png)
 
-## Drive Train Dimensions/Drawings
+* Drive Train Dimensions/Drawings
 
-### West Coast
+## West Coast
 * Size for Bumpers
 * Sizes for Control Boards
 
-### West Coast With Shifter
+## West Coast With Shifter
 * Size for Bumpers
 * Sizes for Control Boards
 
-### Swerve
+## Swerve
 * Size for Bumpers
 * Sizes for Control Boards
 
@@ -33,13 +29,41 @@
 * Size for Bumpers
 * Sizes for Control Boards
 
-# Control Board Drawings
-## Dimensions
+# Operator Interface
+## Maping of Functions to operator Console buttons and Joystick
 
-## Internal Parts Placement
+# Software
+## Subsystems
+### Wheel Function to CAN ID
+| Drive Steer | D | D | D | D | S | S | S | S |
+| ----------- | --- |  --- |  --- |  --- |  --- |  --- |  --- |  --- | 
+| Left Right | L| L | R | R | L | L | R | R |
+| Front Back | F| B| F| B| F| B| F| B|
+| CAN ID | 0| 1| 2 | 3 | 4 |5 | 6 | 7|
+ 
+### West Coast Shifter Pneumatics
+| PCM CAN ID | 0|
+| ------------- | ------------- |
+| Right Solenoid ID | 0 |
+| Left Solenoid ID | 1|
 
-# Interfaces
-## Drive Base 
+## Commands
+
+# Control Systems
+## Control Board Drawings
+### Dimensions
+* Power Board
+* Control Board
+
+### Internal Parts Placement
+* Power Board Internal Parts List
+  * TBD
+* Control Board Internal Parts List
+  * TBD
+
+## Control Signals and Power Map Tables
+
+### Drive Base 
 | Description | Connector | Type | Direction | # wires | Wire Size| Remote End | Total Wires | Total Connections | Pins/ connector |
 | ----------- | --- |  --- |  --- |  --- |  --- |  --- |  --- |  --- |  --- | 
 | Battery Power| SB50 | Power | Out | 2 | 6 | Power Board | 2 | 1 | 2 |
@@ -48,7 +72,7 @@
 | CAN Bus to PCM | DuPont | Signal | In | 2 | 22 | Power Board | 2 | 1 | 2 |
 | PCM Power| [3M Link 381 Series](https://multimedia.3m.com/mws/media/771371O/3mtm-link-connectors-2-position-3-2-1-disty.pdf?&fn=811%202Positio%20LinkDisty%20.pdf)| Power | In | 2 | 18 | Power Board | 2 | 1 | 2 |
 
-## Power Board
+### Power Board
 | Description | Connector | Type | Direction | # wires | Wire Size| Remote End | Total Wires | Total Connections | Pins/ connector |
 | ----------- | --- |  --- |  --- |  --- |  --- |  --- |  --- |  --- |  --- | 
 | Battery Power| SB50 | Power | In | 2 | 6 | Drive Base | 2 | 1 | 2 |
@@ -58,7 +82,7 @@
 | PCM Power| 3M Link  **2** Pos | Power | Out | 2 | 18 | Drive Base| 2 | 1 | 2 |
 | CAN Bus (PDP and Motor controllers) | DuPont 3 pos | Signal | In | 2 | 22 | Control Board | 2 | 1 | 2 |
 
-## Control Board
+### Control Board
 | Description | Connector | Type | Direction | # wires | Wire Size| Remote End | Total Wires | Total Connections | Pins/ connector |
 | ----------- | --- |  --- |  --- |  --- |  --- |  --- |  --- |  --- |  --- | 
 | RoboRio Power| 3M Link 4 Pos w VRM | Power | In  | 2 | 18 | Power Board | 2 | 1 | 2 |
