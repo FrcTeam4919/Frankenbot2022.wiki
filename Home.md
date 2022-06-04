@@ -32,7 +32,7 @@ Frankenbot 2022
 
 # Operator Interface
 ## Mapping of Functions to operator Console buttons and Joystick
-* Need to assign shifter.
+* Need to assign shifter to OI.
 
 # Software
 ## Subsystems
