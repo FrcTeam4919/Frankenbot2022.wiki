@@ -7,28 +7,28 @@ Frankenbot 2022
 ## Use Cases/Function Breakdown 
 * Verbs: Train, evaluate, learn.
 * Control systems:
-  * Modularized control systems into two boards for ease configuration and placement among different drive base configurations.
+  * Modularized control systems into two modules for ease configuration and placement among different drive base configurations.
   * Also, minimize number of connection interfaces between swappable items
-  * Standardize connectors and locations on control boards and drive bases for ease of swapping
+  * Standardize connectors and locations on the modules and drive bases for ease of swapping
 
 # Alternative Designs for Drive Train Configurations
 ![Drive Train Configurations](https://user-images.githubusercontent.com/6474117/168458785-f4a5cfb3-3dad-4f8f-a25e-2408e8c82434.png)
 
 ## West Coast
-* Size for Bumpers = 
-* Sizes for Control Boards = (two areas, subtract battery)
+* Sizing for Bumpers = 
+* Size of Spaces for the modules, subtract battery)
 
 ## West Coast With Shifter
-* Size for Bumpers = 
-* Sizes for Control Boards = (two areas, subtract battery and pneumatics) (What about vertical mount?)
+* Sizing for Bumpers = 
+* Size of Spaces for the modules = (two areas, subtract battery and pneumatics) (What about vertical mount?)
 
 ## Swerve
-* Size for Bumpers = 26" W by 34" L
-* Sizes for Control Boards = 26" W by 19" L
+* Sizing for Bumpers = 26" W by 34" L
+* Size of Space for the modules = 26" W by 19" L
 
 ### Mechanum
-* Size for Bumpers = 
-* Sizes for Control Boards = 
+* Sizing for Bumpers = 
+* Size of Space(s) for the modules = 
 
 # Operator Interface
 ## Mapping of Functions to operator Console buttons and Joystick
@@ -55,22 +55,22 @@ Frankenbot 2022
 * List...
 
 # Control Systems
-## Control Board Drawings
+## Control Modules Drawings
 ### Dimensions
-* Power Board
-* Control Board
+* Module for power components
+* Module for control components
 * Identify where the connectors are on the power control and each drive base. 
-* The drive base will likely have permanently mounted wires to connect between the Power and Control Boards
-* Need to make sure that the placement of connectors on the boards will work for all drive bases. Batter placement on drive base will drive the power board placement
+* The drive base will likely have permanently mounted wires to connect between the power and control modules
+* Need to make sure that the placement of connectors on the boards will work for all drive bases. Battery placement on drive base will drive the power module placement
 
 
 ### Internal Parts Placement
-* Power Board Internal Parts List
+* Power module internal component list
   * PDP
   * Motor Controllers 
     * 4 ea Spark MAX
     * 4 ea ???
-* Control Board Internal Parts List
+* Control module internal component list
   * RoboRio
     * Gyro?
   * Radio
@@ -96,27 +96,27 @@ Frankenbot 2022
 | Description | Connector | Type | Direction | # wires | Wire Size| Remote End | Total Wires | Total Connections | Pins/ connector |
 | ----------- | --- |  --- |  --- |  --- |  --- |  --- |  --- |  --- |  --- | 
 | Battery Power| SB50 | Power | Out | 2 | 6 | Power Board | 2 | 1 | 2 |
-| Motors (4-8) | [PP45](https://powerwerx.com/anderson-powerpole-connectors-45amp-unassembled) | Power | In | 2 | 12 | Power Board | 16 | 8 | 2 |
-| Quad Encoder (4) | [Dupont](https://experience.molex.com/solutions/first-robotics) | Signal | Out | 4 | 22 | Control Board | 16 | 4 | 4 |
+| Motors (4-8) | [PP45](https://powerwerx.com/anderson-powerpole-connectors-45amp-unassembled) | Power | In | 2 | 12 | Power Module | 16 | 8 | 2 |
+| Quad Encoder (4) | [Dupont](https://experience.molex.com/solutions/first-robotics) | Signal | Out | 4 | 22 | Control Module | 16 | 4 | 4 |
 | CAN Bus to PCM | DuPont | Signal | In | 2 | 22 | Power Board | 2 | 1 | 2 |
 | PCM Power| [3M Link 381 Series](https://multimedia.3m.com/mws/media/771371O/3mtm-link-connectors-2-position-3-2-1-disty.pdf?&fn=811%202Positio%20LinkDisty%20.pdf)| Power | In | 2 | 18 | Power Board | 2 | 1 | 2 |
 
-### Power Board
+### Power Module
 | Description | Connector | Type | Direction | # wires | Wire Size| Remote End | Total Wires | Total Connections | Pins/ connector |
 | ----------- | --- |  --- |  --- |  --- |  --- |  --- |  --- |  --- |  --- | 
 | Battery Power| SB50 | Power | In | 2 | 6 | Drive Base | 2 | 1 | 2 |
 | Motor Power (4-8) | [PP45](https://powerwerx.com/anderson-powerpole-connectors-45amp-unassembled) | Power | Out | 2 | 12 | Drive Base | 16 | 8 | 2 |
-| RoboRio Power| [3M Link 381 Series](https://multimedia.3m.com/mws/media/771371O/3mtm-link-connectors-2-position-3-2-1-disty.pdf?&fn=811%202Positio%20LinkDisty%20.pdf) 4 Pos w VRM | Power | Out | 2 | 18 | Control Board | 2 | 1 | 2 |
-| VRM Power| 3M Link 4 Pos w RoboRio | Power | Out | 2 | 18 | Control Board | 2 | 1 | 2 |
+| RoboRio Power| [3M Link 381 Series](https://multimedia.3m.com/mws/media/771371O/3mtm-link-connectors-2-position-3-2-1-disty.pdf?&fn=811%202Positio%20LinkDisty%20.pdf) 4 Pos w VRM | Power | Out | 2 | 18 | Control Module | 2 | 1 | 2 |
+| VRM Power| 3M Link 4 Pos w RoboRio | Power | Out | 2 | 18 | Control Module | 2 | 1 | 2 |
 | PCM Power| 3M Link  **2** Pos | Power | Out | 2 | 18 | Drive Base| 2 | 1 | 2 |
-| CAN Bus (PDP and Motor controllers) | DuPont 3 pos | Signal | In | 2 | 22 | Control Board | 2 | 1 | 2 |
+| CAN Bus (PDP and Motor controllers) | DuPont 3 pos | Signal | In | 2 | 22 | Control Module | 2 | 1 | 2 |
 
-### Control Board
+### Control Module
 | Description | Connector | Type | Direction | # wires | Wire Size| Remote End | Total Wires | Total Connections | Pins/ connector |
 | ----------- | --- |  --- |  --- |  --- |  --- |  --- |  --- |  --- |  --- | 
-| RoboRio Power| 3M Link 4 Pos w VRM | Power | In  | 2 | 18 | Power Board | 2 | 1 | 2 |
-| VRM Power| 3M Link 4 Pos w RoboRio | Power | In  | 2 | 18 | Power Board | 2 | 1 | 2 |
-| CAN Bus (to PDP, Motor controllers & PCM) | DuPont 3 Pos | Signal | Out | 2 | 22 | Power Board | 2 | 1 | 2 |
+| RoboRio Power| 3M Link 4 Pos w VRM | Power | In  | 2 | 18 | Power Module | 2 | 1 | 2 |
+| VRM Power| 3M Link 4 Pos w RoboRio | Power | In  | 2 | 18 | Power Module | 2 | 1 | 2 |
+| CAN Bus (to PDP, Motor controllers & PCM) | DuPont 3 Pos | Signal | Out | 2 | 22 | Power Module | 2 | 1 | 2 |
 | Quad Encoder (4) | [Dupont 8 Pos x 2?](https://experience.molex.com/solutions/first-robotics) | Signal | In  | 4 | 22 | Drive Base | 16 | 4 | 4 |
 
 ## Interfaces Schematic
