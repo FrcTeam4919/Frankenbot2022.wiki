@@ -43,10 +43,12 @@ Frankenbot 2022
 | ----------- | --- |  --- |  --- |  --- |  --- |  --- |  --- |  --- | 
 | Left Right | L| L | R | R | L | L | R | R |
 | Front Back | F| B| F| B| F| B| F| B|
-| CAN ID | 0| 1| 2 | 3 | 4 |5 | 6 | 7|
+| CAN ID | 1| 2 | 3 | 4 |5 | 6 | 7| 8|
+
+NOTE: Should avoid using CAN ID of 0. 
  
 ### West Coast Shifter Pneumatics
-| PCM CAN ID | 0|
+| PCM CAN ID | |
 | ------------- | ------------- |
 | Right Solenoid ID | 0 |
 | Left Solenoid ID | 1|
