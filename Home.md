@@ -48,7 +48,7 @@ Frankenbot 2022
 NOTE: Should avoid using CAN ID of 0. 
  
 ### West Coast Shifter Pneumatics
-| PCM CAN ID | |
+| PCM CAN ID | 0 |
 | ------------- | ------------- |
 | Right Solenoid ID | 0 |
 | Left Solenoid ID | 1|
