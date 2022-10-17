@@ -14,19 +14,19 @@ Frankenbot 2022
 # Alternative Designs for Drive Train Configurations
 ![Drive Train Configurations](https://user-images.githubusercontent.com/6474117/168458785-f4a5cfb3-3dad-4f8f-a25e-2408e8c82434.png)
 
-## West Coast
+## Tank/West Coast
 * Sizing for Bumpers = 
 * Size of Spaces for the modules, subtract battery)
 
-## West Coast With Shifter
+## Tank/West Coast With Shifter
 * Sizing for Bumpers = 
 * Size of Spaces for the modules = (two areas, subtract battery and pneumatics) (What about vertical mount?)
 
-## Swerve
+## Holonomic/Swerve
 * Sizing for Bumpers = 26" W by 34" L
 * Size of Space for the modules = 26" W by 19" L
 
-### Mechanum
+### Holonomic/Mechanum
 * Sizing for Bumpers = 
 * Size of Space(s) for the modules = 
 
@@ -45,7 +45,7 @@ Frankenbot 2022
 | Front Back | F| B| F| B| F| B| F| B|
 | CAN ID | 1| 2 | 3 | 4 |5 | 6 | 7| 8|
 
-NOTE: Should avoid using CAN ID of 0. 
+NOTE: Should avoid using CAN ID of 0 for motor controllers. 
  
 ### West Coast Shifter Pneumatics
 | PCM CAN ID | 0 |
