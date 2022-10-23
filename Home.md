@@ -71,7 +71,7 @@ NOTE: Should avoid using CAN ID of 0 for motor controllers.
   * PDP
   * Motor Controllers 
     * 4 ea Spark MAX
-    * 4 ea ???
+    * 4 ea VictorSPX
 * Control module internal component list
   * RoboRio
     * Gyro?
