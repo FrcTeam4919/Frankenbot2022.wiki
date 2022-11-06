@@ -65,7 +65,6 @@ NOTE: Should avoid using CAN ID of 0 for motor controllers.
 * The drive base will likely have permanently mounted wires to connect between the power and control modules
 * Need to make sure that the placement of connectors on the boards will work for all drive bases. Battery placement on drive base will drive the power module placement
 
-
 ### Internal Parts Placement
 * Power module internal component list
   * PDP
@@ -81,10 +80,12 @@ NOTE: Should avoid using CAN ID of 0 for motor controllers.
   * Microsoft Camera ?
 
 * Drive Base
+  * Battery Holder
   * Motors
-    * 4 Ea CIM?
-    * Additional 4 ?? on swerve
-  * Battery
+    * 4 Ea CIM for Tank, Tank w/ Shifter, Mechanum
+    * Swerve:
+       * Steer: 4 ???
+       * Drive: 4 ???
   * On Shifter
     * PCM
     * Compressor
