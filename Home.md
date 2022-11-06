@@ -26,7 +26,7 @@ Frankenbot 2022
 * Sizing for Bumpers = 26" W by 34" L
 * Size of Space for the modules = 26" W by 19" L
 
-### [Holonomic](http://www.robotplatform.com/knowledge/Classification_of_Robots/Holonomic_and_Non-Holonomic_drive.html)/Mechanum
+## [Holonomic](http://www.robotplatform.com/knowledge/Classification_of_Robots/Holonomic_and_Non-Holonomic_drive.html)/Mechanum
 * Sizing for Bumpers = 
 * Size of Space(s) for the modules = 
 
