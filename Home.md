@@ -57,21 +57,22 @@ NOTE: Should avoid using CAN ID of 0 for motor controllers.
 * List...
 
 # Control Systems
-## Control Modules Drawings
+## Specifications
 ### Dimensions
-* Module for power components
-* Module for control components
-* Identify where the connectors are on the power control and each drive base. 
-* The drive base will likely have permanently mounted wires to connect between the power and control modules
-* Need to make sure that the placement of connectors on the boards will work for all drive bases. Battery placement on drive base will drive the power module placement
+* Module for power components = H W D
+* Module for control components = H W D
+* To Do for each base:
+  * Identify where the connectors are on the power control and each drive base. 
+  * The drive base will likely have permanently mounted wires to connect between the power and control modules
+  * Need to make sure that the placement of connectors on the boards will work for all drive bases. Battery placement on drive base will drive the power module placement
 
-### Internal Parts Placement
-* Power module internal component list
+## Parts Placement
+* Power module internal component list:
   * PDP
   * Motor Controllers 
     * 4 ea Spark MAX
     * 4 ea VictorSPX
-* Control module internal component list
+* Control module internal component list:
   * RoboRio
     * Gyro?
   * Radio
@@ -79,14 +80,14 @@ NOTE: Should avoid using CAN ID of 0 for motor controllers.
   * RSL
   * Microsoft Camera ?
 
-* Drive Base
+* All Drive Bases Common:
   * Battery Holder
   * Motors
     * 4 Ea CIM for Tank, Tank w/ Shifter, Mechanum
     * Swerve:
        * Steer: 4 ???
        * Drive: 4 ???
-  * On Shifter
+  * Only on Shifter Base:
     * PCM
     * Compressor
     * Air Tank
